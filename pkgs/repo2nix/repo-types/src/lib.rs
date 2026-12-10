@@ -27,7 +27,7 @@ pub struct GitRefType(pub String);
 pub struct RepoUrl(pub String);
 
 // TODO(cyclic-pentane): make these configurable maybe?
-const GITILES_INSTANCES: &[&str] = &["android.googlesource.com"];
+const GITILES_INSTANCES: &[&str] = &[]; // &["android.googlesource.com"];
 const GITLAB_INSTANCES: &[&str] = &["gitlab.com"];
 
 #[derive(Clone, Debug, PartialEq, Eq, PartialOrd, Ord)]
