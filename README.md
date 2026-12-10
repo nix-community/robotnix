@@ -4,8 +4,7 @@ SPDX-License-Identifier: MIT
 -->
 
 > [!IMPORTANT]
-> The project is currently in the process of being picked up by a new maintainer, and many components are still in disrepair after having been unmaintained for three years.
-> Currently, we are able to keep up with the LineageOS and GrapheneOS upstreams, but that could change at any point.
+> Robotnix is currently unmaintained.
 
 At this point, Robotnix is not ready for daily use. Treat it as in-development alpha software.
 
