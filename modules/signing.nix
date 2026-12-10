@@ -321,6 +321,9 @@ in
         "hardware.biometrics.fingerprint.virtual"
         "telephonycore"
       ]
+      ++ lib.optionals (config.androidVersion >= 17) [
+        "webapp"
+      ]
     );
 
     signing = {
@@ -398,6 +401,11 @@ in
           "ServiceWifiResources.apk" = "${config.device}/releasekey";
           "WifiDialog.apk" = "${config.device}/releasekey";
           "Bluetooth.apk" = "${config.device}/bluetooth";
+        })
+        // (lib.optionalAttrs (config.androidVersion >= 17) {
+          "TelecomServiceResources.apk" = "${config.device}/releasekey";
+          "TelecomUi.apk" = "${config.device}/releasekey";
+          "WebAppService.apk" = "${config.device}/releasekey";
         });
       extraApexPayloadKeys = builtins.listToAttrs (
         map (name: {
